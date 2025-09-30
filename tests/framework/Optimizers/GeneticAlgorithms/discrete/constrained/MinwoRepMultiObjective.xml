@@ -73,7 +73,7 @@
         <type>min, max, min</type>
       </samplerInit>
       <GAparams>
-        <populationSize>50</populationSize>
+        <populationSize>10</populationSize>
         <parentSelection>tournamentSelection</parentSelection>
         <reproduction>
           <crossover type="twoPointsCrossover">
@@ -121,7 +121,7 @@
   <Samplers>
     <MonteCarlo name="MC_samp">
       <samplerInit>
-        <limit>50</limit>
+        <limit>10</limit>
         <initialSeed>050877</initialSeed>
       </samplerInit>
       <variable name="x1">
